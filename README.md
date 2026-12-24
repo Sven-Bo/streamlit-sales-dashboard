@@ -18,6 +18,9 @@ ctrl-c
 ## Demo
 Sales Dashboard: https://www.salesdashboard.pythonandvba.com/
 
+Run the code from this repo yourself, no install needed:
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/Sven-Bo/streamlit-sales-dashboard)
+
 ## Screenshot
 ![Dashboard Screenshot](./Dashboard_Sample.png)
 
